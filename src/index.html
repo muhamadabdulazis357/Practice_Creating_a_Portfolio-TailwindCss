@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Web portofolio tailwind CSS"> 
+    <meta name="keyword" content="tailwind CSS, tailwind">
+    <meta name="Author" content="Anonymous">
+    <title>Portfolio</title>
+    <link href="./output.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" href="app.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+<section class="w-screen mx-auto px-4">
+  <nav class="flex items-center justify-between p-5 fixed top-0 left-0 w-full bg-white shadow z-50">
+
+    <!-- Logo -->
+    <div class="flex flex-shrink-0 mr-6">
+      <img src="image/logo.png" alt="Logo Codepolitan" class="h-10 mr-2">
+    </div>
+
+    <!-- Burger Button (appears on mobile) -->
+    <button id="menu-btn" class="lg:hidden block px-3 py-2 border border-indigo-400 text-indigo-500 rounded">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" class="h-6 w-6">
+        <line x1="4" y1="6" x2="20" y2="6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        <line x1="4" y1="12" x2="20" y2="12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        <line x1="4" y1="18" x2="20" y2="18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+    </button>
+
+    <!-- Desktop Menu -->
+    <div class="hidden lg:flex lg:items-center w-full">
+    
+    <!-- Left menu -->
+    <div class="flex items-center gap-6">
+        <a href="#about"   class="text-gray-600 hover:text-gray-900 text-lg">About Me</a>
+        <a href="#skill"   class="text-gray-600 hover:text-gray-900 text-lg">Skill Framework</a>
+        <a href="#recent"  class="text-gray-600 hover:text-gray-900 text-lg">Recent Work</a>
+        <a href="#contact" class="text-gray-600 hover:text-gray-900 text-lg">Contact Me</a>
+    </div>
+
+    <!-- Right button -->
+    <a href="#contact" class="ml-auto inline-block text-sm px-4 py-2 rounded text-gray-600 border border-gray-600 hover:text-white hover:bg-indigo-700">
+        Contact Me
+    </a>
+</div>
+
+    
+
+  
+
+  <!-- Mobile Menu (hidden default) -->
+  <div id="mobile-menu" class="hidden p-4 bg-white shadow mt-20 lg:hidden">
+    <a href="#about" class="block py-2 text-gray-600 hover:text-gray-900 text-lg">About Me</a>
+    <a href="#skill" class="block py-2 text-gray-600 hover:text-gray-900 text-lg">Skill Framework</a>
+    <a href="#recent" class="block py-2 text-gray-600 hover:text-gray-900 text-lg">Recent Work</a>
+    <a href="#contact" class="block py-2 text-gray-600 hover:text-gray-900 text-lg">Contact Me</a>
+    <a href="#" class="mt-3 inline-block px-4 py-2 border border-gray-600 rounded hover:bg-indigo-700 hover:text-white">
+      Contact Me
+    </a>
+  </div>
+</nav>
+</section>
+
+
+    <!-- About Me -->
+    <section class="w-screen mx-auto py-4 gradient pt-28 scroll-mt-20" id="about">
+        <div class="px-16 py-8 text-center text-white">
+            <h1 class="w-full text-5xl font-bold">About Me</h1>
+            <div class="mb-4">
+                <div class="bg-pink-500 w-1/4 opacity-75 rounded h-1 mx-auto"></div>
+            </div>
+            <h2 class="text-3xl font-bold mb-2">
+                Hi, I'm Anonymous. Nice to meet you.
+            </h2>
+            <h3 class="text-lg mb-2">
+                I am a programmer and also an analyst. Apart from being able to create applications using programming languages, I can also design a system that users need.
+            </h3>
+            <div class="w-full">
+                <div class="px-4 py-4">
+                    <img src="image/profil.png" alt="profil" class="shadow-lg rounded-full max-w-full mx-auto text-center w-48">
+                </div>
+            </div>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 bg-white m-10 rounded-lg py-4 px-4 md:py-8 md:px-8 sm:grid-cols-1 md:text-center justify-center place-items-center">
+            <div class="w-full md:max-w-sm shadow-lg px-4 py-4 bg-white m-3 text-center">
+                <i class="fa-solid fa-code text-blue-500 fa-5x mb-6"></i>
+                    <div class="p4">
+                        <p class="font-bold text-lg md:text-xl mb-6">Programming</p>
+                        <p class="text-gray-600 text-base mb-2">React Native</p>
+                        <hr class="text-gray-600 mb2">
+                        <p class="text-gray-600 text-base mb-2">Flutter</p>
+                        <hr class="text-gray-600 mb2">
+                        <p class="text-gray-600 text-base mb-2">Next.JS</p>
+                        <hr class="text-gray-600 mb2">
+                        <p class="text-gray-600 text-base mb-2">Kotlin</p>
+                        <hr class="text-gray-600 mb2">
+                    </div>   
+                <div class="px-2 py-4">
+                    <button class="bg-blue-500 hover:bg-blue-700 md:bg-red-500 text-white font-bold px-4 py-2 shadow-md rounded-tl-lg rounded-br-lg">View Portfolio</button>
+                </div>
+            </div>
+            <div class="w-full md:max-w-sm shadow-lg px-4 py-4 bg-white m-3 text-center">
+                <i class="fa-solid fa-pen-ruler text-red-500 fa-5x mb-6"></i>
+                    <div class="p4">
+                        <p class="font-bold text-lg md:text-xl mb-6">Design</p>
+                        <p class="text-gray-600 text-base mb-2">UI</p>
+                        <hr class="text-gray-600 mb2">
+                        <p class="text-gray-600 text-base mb-2">Mobile</p>
+                        <hr class="text-gray-600 mb2">
+                        <p class="text-gray-600 text-base mb-2">Logo</p>
+                        <hr class="text-gray-600 mb2">
+                        <p class="text-gray-600 text-base mb-2">IOS</p>
+                        <hr class="text-gray-600 mb2">
+                    </div>   
+                <div class="px-2 py-4">
+                    <button class="bg-blue-500 hover:bg-blue-700 md:bg-red-500 text-white font-bold px-4 py-2 shadow-md rounded-tl-lg rounded-br-lg">View Portfolio</button>
+                </div>
+            </div>
+            <div class="w-full md:max-w-sm shadow-lg px-4 py-4 bg-white m-3 text-center">
+                    <i class="fa-solid fa-database text-green-500 fa-5x mb-6"></i>
+                    <div class="p4">
+                        <p class="font-bold text-lg md:text-xl mb-6">Database</p>
+                        <p class="text-gray-600 text-base mb-2">MySQL</p>
+                        <hr class="text-gray-600 mb2">
+                        <p class="text-gray-600 text-base mb-2">SQL Server</p>
+                        <hr class="text-gray-600 mb2">
+                        <p class="text-gray-600 text-base mb-2">Oracl</p>
+                        <hr class="text-gray-600 mb2">
+                        <p class="text-gray-600 text-base mb-2">PostgresSQL</p>
+                        <hr class="text-gray-600 mb2">
+                    </div>   
+                <div class="px-2 py-4">
+                    <button class="bg-blue-500 hover:bg-blue-700 md:bg-red-500 text-white font-bold px-4 py-2 shadow-md rounded-tl-lg rounded-br-lg">View Portfolio</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skill Framework -->
+    <section class="container mx-auto py-4 bg-white px-4 scroll-mt-20" id="skill">
+        <div class="flex flex-wrap">
+            <div class="w-full md:w-4/12 ml-auto mr-auto px-4 mt-20">
+                <img src="image/image.png" alt="gambar" class="max-w-full rounded-lg shadow-lg">
+            </div>
+            <div class="w-full md:w-5/12 ml-auto mr-auto px-4">
+                <div class="md:pr-12">
+                    <h1 class="w-full my-2 text-5xl font-bold text-center text-gray-700">Skill Framework</h1>
+                    <div class="mb-4">
+                        <div class="h-1 mx-auto bg-pink-500 w-1/2 opacity-75 my-0 mx-0 rounded"></div>
+                        <p class="mt-4 text-lg text-gray-600">Following are the items and skill scales for the framework:</p>
+                        <ul class="list-none mt-4">
+                            <li class="grid grid-cols-2 py-2">
+                                <p class="text-lg text-gray-600">Codeigniter</p>
+                                <div class="gradient-skill w-7/8"></div>
+                            </li>
+                            <li class="grid grid-cols-2 py-2">
+                                <p class="text-lg text-gray-600">Laravel</p>
+                                <div class="gradient-skill w-3/4"></div>
+                            </li>
+                            <li class="grid grid-cols-2 py-2">
+                                <p class="text-lg text-gray-600">Bootstrap</p>
+                                <div class="gradient-skill w-2/3"></div>
+                            </li>
+                            <li class="grid grid-cols-2 py-2">
+                                <p class="text-lg text-gray-600">Tailwindcss</p>
+                                <div class="gradient-skill w-1/2"></div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recent Work -->
+    <section class="w-screen mx-auto py-8 bg-gray-200 scroll-mt-20" id="recent">
+        <div class="text-center mb-8">
+            <h1 class="w-full my-2 text-5xl font-bold text-gray-700">My Recent Work</h1>
+            <div class="mb-4">
+                <div class="h-1 mx-auto bg-pink-500 w-1/4 opacity-75 my-0 py-0 rounded"></div>
+            </div>
+            <p class="text-lg m-4 text-gray-600">Here is my latest work :</p>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 m-8">
+            <div class="bg-white px-4 py-4 m-2 shadow-lg rounded">
+                <img src="image/image1.png" alt="gambar1" class="w-full rounded-lg">
+                <div class="px-2 py-2 text-center">
+                    <p class="font-bold text-xl mb-2 text-gray-700">Research Information System</p>
+                    <p class="text-gray-700 text-base">Research information system for lecturers and students at the University of South Tangerang Institute of Technology</p>
+                </div>
+                <div class="px-2 py-4 text-center">
+                    <button class="bg-blue-500 hover:bg-blue-700 text-white font-bold px-4 py-2 shadow-md rounded-tr-lg rounded-bl-lg">Detail</button>
+                </div>
+            </div>
+            <div class="bg-white px-4 py-4 m-2 shadow-lg rounded">
+                <img src="image/image2.png" alt="gambar1" class="w-full rounded-lg">
+                <div class="px-2 py-2 text-center">
+                    <p class="font-bold text-xl mb-2 text-gray-700">Library Information System</p>
+                    <p class="text-gray-700 text-base">Library information system for Tangerang city library</p>
+                </div>
+                <div class="px-2 py-4 text-center">
+                    <button class="bg-blue-500 hover:bg-blue-700 text-white font-bold px-4 py-2 shadow-md rounded-tr-lg rounded-bl-lg">Detail</button>
+                </div>
+            </div>
+            <div class="bg-white px-4 py-4 m-2 shadow-lg rounded">
+                <img src="image/image3.png" alt="gambar1" class="w-full rounded-lg">
+                <div class="px-2 py-2 text-center">
+                    <p class="font-bold text-xl mb-2 text-gray-700">Financial Information System</p>
+                    <p class="text-gray-700 text-base">Financial information system for companies Delivering</p>
+                </div>
+                <div class="px-2 py-4 text-center">
+                    <button class="bg-blue-500 hover:bg-blue-700 text-white font-bold px-4 py-2 shadow-md rounded-tr-lg rounded-bl-lg">Detail</button>
+                </div>
+            </div>
+            <div class="bg-white px-4 py-4 m-2 shadow-lg rounded">
+                <img src="image/image4.png" alt="gambar1" class="w-full rounded-lg">
+                <div class="px-2 py-2 text-center">
+                    <p class="font-bold text-xl mb-2 text-gray-700">Asset Information System</p>
+                    <p class="text-gray-700 text-base">Asset information system for laboratories</p>
+                </div>
+                <div class="px-2 py-4 text-center">
+                    <button class="bg-blue-500 hover:bg-blue-700 text-white font-bold px-4 py-2 shadow-md rounded-tr-lg rounded-bl-lg">Detail</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Me -->
+    <section id="contact" class="w-screen mx-auto py-4 gradient-bottom scroll-mt-20">
+        <h1 class="w-full my-2 text-5xl font-bold text-center text-white">Contact me</h1>
+        <div class="mb-4">
+            <div class="h-1 mx-auto bg-pink-500  w-2/3 md:w-1/6 opacity-75 my-0 py-0 rounded"></div>
+        </div>
+        <div class="container p-4 mb-6 w-full lg:w-1/2 shadow-lg rounded-lg bg-gray-200 mx-auto">
+			<form class="p-5 lg:p-10 text-center">
+				<h4 class="text-2xl font-semibold">Want to contact me?</h4>
+				<p class="mt-1 mb-4 text-gray-600">Please send a message.</p>
+				<div class="w-full mb-4 mt-8">
+					<label class="uppercase text-gray-600 text-xs font-bold">Full name</label>
+					<input type="text" class="mt-2 px-3 py-3 placeholder-gray-500 text-gray-600 bg-white rounded text-sm shadow w-full" placeholder="Full name">
+				</div>
+
+				<div class="w-full mb-4 mt-4">
+					<label class="uppercase text-gray-600 text-xs font-bold">Email</label>
+					<input type="text" class="mt-2 px-3 py-3 placeholder-gray-500 text-gray-600 bg-white rounded text-sm shadow w-full" placeholder="Email">
+				</div>
+
+				<div class="w-full mb-4 mt-4">
+					<label class="uppercase text-gray-600 text-xs font-bold">Message</label>
+					<textarea rows="4" cols="80" class="mt-2 px-3 py-3 placeholder-gray-500 text-gray-600 bg-white rounded text-sm shadow w-full" placeholder="Write a message..."></textarea>
+				</div>
+				<div class="mt-6">
+					<button class="bg-indigo-700 text-white text-sm font-bold uppercase px-6 py-3 rounded shadow hover:bg-indigo-900 hover:shadow-lg" type="button">Send message</button>
+				</div>
+			</form>
+        </div>
+    </section>
+
+    <!-- footer -->
+    <section class="w-screen mx-auto py-4 bg-white mt-8 mb-8 scroll-mt-20">
+		  <div class="text-center">
+			 <a href="#" class="text-indigo-700 hover:text-indigo-900 p-2 ">
+				<i class="fa-2x fab fa-facebook"></i>
+			 </a>
+			 <a href="#" class="text-indigo-700 hover:text-indigo-900 p-2 ">
+				<i class="fa-2x fab fa-twitter"></i>
+			 </a>
+			 <a href="#" class="text-indigo-700 hover:text-indigo-900 p-2 ">
+			   <i class="fa-2x fab fa-instagram"></i>
+			 </a>
+		 </div>
+		 <div class="text-center mt-4 text-gray-600">
+		   Design with Tailwindcss
+		 </div>
+    </section>
+
+    <script>  
+    const btn = document.getElementById("menu-btn");
+    const menu = document.getElementById("mobile-menu");
+
+    btn.addEventListener("click", () => {
+        menu.classList.toggle("hidden");
+    });
+
+</script>
+</body>
+</html>
